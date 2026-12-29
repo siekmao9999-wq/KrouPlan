@@ -9,17 +9,6 @@ import {
   DEFAULT_PHYSICS_NEWTON_GAME,
   DEFAULT_CHEMISTRY_H2O_GAME,
 } from '@/types/educational-game';
-
-export {
-  type EducationalGameData,
-  DEFAULT_ALGEBRA_GRID_GAME,
-  DEFAULT_PYTHAGORAS_GAME,
-  DEFAULT_AB_SQUARE_GAME,
-  DEFAULT_CUBE_3D_GAME,
-  DEFAULT_PHYSICS_NEWTON_GAME,
-  DEFAULT_CHEMISTRY_H2O_GAME,
-};
-
 function getAiClient() {
   return new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY,
